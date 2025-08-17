@@ -27,8 +27,8 @@ A NestJS-based REST API to fetch, normalize, deduplicate, enrich, and paginate c
 1. Clone the repository:
 
    ```
-   git clone https://your-repo-url.git
-   cd your-repo-folder
+   git clone git@github.com:jaydipsinhraol/polluted-cities-service.git
+   cd polluted-cities-service
    ```
 
 2. Install dependencies:
